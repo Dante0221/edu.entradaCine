@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Cine supremo 4K</title>
+</head>
+<body>
+<h1>COMPRA DE ENTRADA</h1>
+<hr>
+<h2><strong>PROMOCIONES</strong></h2>
+<ul name="lista1">
+    <li><h3>precio base de entrada:$1200</h3></li> <li>Miercoles 2x1</li>
+    <li>Menores de 12:20% Descuento</li>
+    <li>Mayores de 65:30% Descuento</li>
+</ul>
+<hr>
+
+<form>
+<label for="numeroEntradas">Entradas a comprar
+<input type="number" name="numeroEntradas" id="numeroEntradas" placeholder="3">
+</label>
+<br>
+Dia que quiere la entrada<select name="diaSemana" id="diaSemana">
+<option value="Lunes">Lunes</option>
+<option value="Martes">Martes</option>
+<option value="Miercoles">Miercoles</option>
+<option value="Jueves">Jueves</option>
+<option value="Viernes">Viernes</option>
+<option value="Sabado">Sabado</option>
+<option value="Domingo">Domingo</option>
+
+</select>
+<br>
+Introduzca la edad:<label for="edadUsuario">
+<input type="number" name="edadUsuario" id="edadUsuario" placeholder="18">
+</label>
+<br>
+<input type="button" value="ENVIAR" onclick="agregarEntradas()" name="enviar" id="boton">
+<input type="Reset">
+</form>
+ENTRADAS:
+<ul id="listaResultados">
+    </ul>
+    <script src="javaa.js"></script>
+    <link rel="stylesheet" href="style.css">
+</body>
+</html>
